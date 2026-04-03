@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+opencv-python-headless
+numpy
+scikit-learn
+mediapipe
+pillow
